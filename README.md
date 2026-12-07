@@ -25,7 +25,7 @@ I'm a Data Science & Analytics fresher with hands-on internship experience build
 
 ### 🎓 Education & Qualifications
 
-- **YOUR_DEGREE (e.g., B.E. / B.Tech in Computer Science / Data Science)** — YOUR_COLLEGE_NAME *(YOUR_GRADUATION_YEAR)*
+- **B.E. in Computer Science & Engineering** — Nagarjuna College of Engineering and Technology *(2026)*
 - **Oracle Cloud Infrastructure (OCI) 2025** — AI Foundations Associate
 - **Microsoft Azure Fundamentals** — AZ-900
 - **SphereNex** — Data Science & Analytics Internship (15 weeks)
